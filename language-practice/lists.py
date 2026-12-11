@@ -1,2 +1,12 @@
-fruits = ['apple','banana','orange']
+fruits = ['orange','banana','apple']
+#print(fruits)
+#fruits.sort()
+#print(fruits)
+#fruits.reverse()
+#print(fruits)
+fruits.append("apple")
+#print(fruits)
+fruits.insert(1,"pear")
+print(fruits)
+fruits.pop()
 print(fruits)

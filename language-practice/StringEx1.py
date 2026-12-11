@@ -1,7 +1,8 @@
-text = "Pythong ptogramming"
+#Created by Jaspal Dhaliwal;June 28th 2026
+title = "The Good, The Bad, and the Ugly"
+print(title)
 
-#access single char
-print( text[0])
-print( text[-1])
+splitted = title.split(' ')
+print(len(splitted))
 
-
+print('Jaspal' , 'manisha' , 'aarya')
